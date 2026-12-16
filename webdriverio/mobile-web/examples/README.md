@@ -7,7 +7,7 @@ More information about the W3C capabilities and Sauce Labs can be found
 [here](https://wiki.saucelabs.com/display/DOCS/W3C+Capabilities+Support). An example configuration on how to use this
 with WebdriverIO can be found in this [test/configs/wdio.saucelabs.conf.js](./test/configs/wdio.saucelabs.conf.js)-file.
 
-All Appium capabilities, see [this link](http://appium.io/docs/en/writing-running-appium/caps/)should be prefixed with 
+All Appium capabilities, see [this link](https://appium.io/docs/en/latest/guides/caps/)should be prefixed with 
 `appium:{capability-name}`
 
 ## Install dependencies
