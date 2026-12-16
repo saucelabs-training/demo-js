@@ -1,6 +1,6 @@
 # WebdriverIO Native App Simple Example
 This folder is a very simple example to get you started with your native appium testing. Please refer to the appium
-documentation [here](https://appium.io/docs/en/about-appium/getting-started/?lang=en#getting-started) to set up your 
+documentation [here](https://appium.io/docs/en/latest/quickstart/?lang=en) to set up your 
 machine if you have not yet setup your machine to run appium tests.
 
 ## Install dependencies
